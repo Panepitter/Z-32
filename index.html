@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Z-32 | System Override</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas per Starfield / Warp Effect -->
+  <canvas id="cosmos"></canvas>
+  
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Layer 1: Intro (Il Monolite) -->
+  <div id="intro-layer" class="layer">
+    <div class="monolith">
+      <h1 class="glitch" data-text="Z-32">Z-32</h1>
+      <div class="subtitle">COGNITIVE WRAPPER</div>
+      <div class="scroll-hint">
+        <div class="mouse"></div>
+        <span>INITIATE DIVE</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Layer 2: The Interface (L'Agente) -->
+  <div id="interface-layer" class="layer hidden">
+    <div class="scan-overlay"></div>
+    <div class="scan-line"></div>
+    
+    <div class="system-alert">
+      <div class="alert-title">SYSTEM OVERRIDE</div>
+      <div class="alert-msg">ACCESS GRANTED</div>
+    </div>
+    
+    <!-- Sfondo atmosferico interfaccia -->
+    <div class="deep-space-glow"></div>
+    <div class="deep-space-grid"></div>
+    
+    <!-- L'Entità AI (Il "Volto" di Z-32) -->
+    <div class="ai-entity-container">
+      <div class="horizon-line"></div>
+      <div class="ai-core">
+        <div class="core-inner"></div>
+        <div class="core-ring"></div>
+        <div class="core-ring-2"></div>
+      </div>
+      <div class="ai-status">Z-32 NEURAL LINK</div>
+    </div>
+
+    <!-- Area Chat Fluttuante -->
+    <div class="chat-container">
+      <div class="chat-stream" id="terminal-output">
+        <!-- I messaggi vengono iniettati qui -->
+      </div>
+      
+      <div class="input-wrapper">
+        <div class="input-glass">
+          <input type="text" id="cmd-input" placeholder="Interagisci con il sistema..." autocomplete="off">
+          <div class="input-indicator"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HUD Minimale -->
+    <div class="hud-overlay">
+      <div class="hud-tl">SYS.OP.READY</div>
+      <div class="hud-tr">ENC: AES-256</div>
+      <div class="hud-bl">COGNITIVE WRAPPER</div>
+      <div class="hud-br" id="fps-counter">60 FPS</div>
+    </div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="scanline"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
